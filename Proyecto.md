@@ -1,4 +1,4 @@
- ![](https://raw.githubusercontent.com/masdatascience/R/master/Imagenes/0_Pelicula.jpg)
+![](https://raw.githubusercontent.com/masdatascience/R/master/Imagenes/0_Pelicula.jpg)
 
 # Proyecto MoneyBall 
 ## Comencemos... por el inicio : Reglas de béisbol 
@@ -31,10 +31,11 @@ En este proyecto, trabajaremos con algunos datos y con el objetivo de tratar de 
 El objetivo principal de este proyecto es que te sientas cómodo trabajando con R en datos reales para tratar de obtener información ACCIONABLE 🥇 .
 
 ## ¡Empecemos!  
-**¡Sigue los pasos descritos en negrita a continuación con tus nuevas habilidades de R y ayuda a los Oakland a reclutar jugadores infravalorados! **
+**¡Sigue los pasos descritos en negrita a continuación con tus nuevas habilidades de R y ayuda a los Oakland a reclutar jugadores infravalorados!**
 
 ## Datos 
 Utilizaremos datos del sitio web de Sean Lahaman, una fuente muy útil para las estadísticas de béisbol.  
+Accede aqui y descarga este dataset [#5](https://github.com/masdatascience/R/raw/master/5_proyecto.csv) y este dataset [#6](https://github.com/masdatascience/R/raw/master/6_proyecto.csv)
 
 ## Pasos a desarrollar
 
