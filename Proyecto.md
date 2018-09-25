@@ -9,9 +9,9 @@ _Fuente: Wikipedia_
 
 ### El equipo Oakland - 2002  
 
-La temporada 2002 de Oakland Athletics fue la 35ª del equipo en Oakland, California. También fue la temporada número 102 en la historia de la franquicia. Los Atléticos terminaron primero en el Oeste de la Liga Americana con un récord de 103-59.
+La temporada 2002 de Oakland Athletics fue la 35ª del equipo en Oakland, California. También fue la temporada número 102 en la historia de la franquicia. Los Athletics terminaron primero en el Oeste de la Liga Americana con un récord de 103-59.
 
-La campaña de Atletismo 2002 se encuentra entre las más famosas en la historia de la franquicia. Después de la temporada 2001, Oakland vio la salida de tres jugadores clave (los niños perdidos). Billy Beane, el gerente general del equipo, respondió con una serie de fichajes de agentes libres bajo el radar. El atletismo de nueva imagen, a pesar de una falta comparativa de poder estelar, sorprendió al mundo del béisbol superando el récord de temporada regular del equipo de 2001. El equipo es más famoso, sin embargo, por ganar 20 juegos consecutivos entre el 13 de agosto y el 4 de septiembre de 2002. [1] La temporada de los Atléticos fue el tema del libro de Michael Lewis 2003: El arte de ganar un juego injusto (ya que Lewis tuvo la oportunidad de seguir al equipo durante toda la temporada)
+La campaña de Athletics 2002 se encuentra entre las más famosas en la historia de la franquicia. Después de la temporada 2001, Oakland vio la salida de tres jugadores clave (los niños perdidos). Billy Beane, el gerente general del equipo, respondió con una serie de fichajes de agentes libres bajo el radar. El Athletic de nueva imagen, a pesar de una falta comparativa de poder estelar, sorprendió al mundo del béisbol superando el récord de temporada regular del equipo de 2001. El equipo es más famoso, sin embargo, por ganar 20 juegos consecutivos entre el 13 de agosto y el 4 de septiembre de 2002. [1] La temporada de los Athletics fue el tema del libro de Michael Lewis 2003: El arte de ganar un juego injusto (ya que Lewis tuvo la oportunidad de seguir al equipo durante toda la temporada)
 
 Este proyecto se basa en el libro escrito por Michael Lewis (más tarde se convirtió en una película).
 
