@@ -41,6 +41,8 @@ Accede aqui y descarga este dataset [#5](https://github.com/masdatascience/R/raw
 
 ### Parte 1 - Cargue y gestión inicial de datos
 
+***
+
 **1.Cargue el archivo a un data frame**
 Cargue el archivo 5_proyecto.csv a un data frame (read.csv)
 
