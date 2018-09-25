@@ -84,7 +84,7 @@ Sugerencia: para SLG, necesita 1B (Singles), esto no está en su marco de datos.
 
 **4. Crear una columna SLG**
 
-**5. Crear porcentaje en base con la siguiente formula (H + BB + HBP)/(AB + BB + HBP + SF)
+**5. Crear porcentaje en base con la siguiente formula (H + BB + HBP)/(AB + BB + HBP + SF)**
 
 **6.Verifique la estructura de su marco de datos usando str ()**
 
