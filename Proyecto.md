@@ -58,28 +58,37 @@ Cargue el archivo 5_proyecto.csv a un data frame (read.csv)
 
 
 ### Parte 2 - Ingeniería 
+
+***
+
 ¡Necesitamos agregar tres estadísticas más que se usaron en Moneyball! Estos son:
 
 * [Promedio de bateo](https://en.wikipedia.org/wiki/Batting_average) 
 * [Porcentaje base](http://en.wikipedia.org/wiki/On-base_percentage) 
 * [Porcentaje de Slugging](http://en.wikipedia.org/wiki/Slugging_percentage) 
+
 Haga clic en los enlaces provistos y busque en la página de wikipedia la fórmula para crear la nueva estadística. Por ejemplo, para Batting Average, necesitarás desplazarte hacia abajo hasta que veas: 
 _AVG = H / AB_
  
 Lo que significa que el promedio de bateo es igual a H (éxitos) dividido por AB (en la base). 
 Así que haremos lo siguiente para crear una nueva columna llamada BA y agregarla a nuestro marco de datos:
+
 **1. Agregar nueva columna: __bateo $ BA <- bateo $ H / bateo $ AB__**
 
 **2.verifique las últimas 5 entradas de la columna BA de su marco de datos**
 
-¡Ahora haz lo mismo para algunas columnas nuevas! En Porcentaje Base (OBP) y Porcentaje de Slugging (SLG). Sugerencia: para SLG, necesita 1B (Singles), esto no está en su marco de datos. Sin embargo, puede calcularlo restando dobles, triples y jonrones de hits totales (H): 1B = H-2B-3B-HR
+¡Ahora haz lo mismo para algunas columnas nuevas! En Porcentaje Base (OBP) y Porcentaje de Slugging (SLG). 
+Sugerencia: para SLG, necesita 1B (Singles), esto no está en su marco de datos. Sin embargo, puede calcularlo restando dobles, triples y jonrones de hits totales (H): 1B = H-2B-3B-HR
 
 **3. Crear columna OBP**
+
 **4. Crear una columna SLG**
 
 **5.Verifique la estructura de su marco de datos usando str ()**
 
-## Integrando datos salariales con datos de bateo 
+### Integrando datos salariales con datos de bateo 
+
+***
 
 Sabemos que no solo queremos los mejores jugadores, queremos los jugadores más infravalorados , ¡lo que significa que también necesitaremos saber la información salarial actual! Tenemos información salarial en el archivo csv '6_proyecto.csv'.
 
