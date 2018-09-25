@@ -86,7 +86,7 @@ Sugerencia: para SLG, necesita 1B (Singles), esto no está en su marco de datos.
 
 **5.Verifique la estructura de su marco de datos usando str ()**
 
-### Integrando datos salariales con datos de bateo 
+### Paso 3- Integrando datos salariales con datos de bateo 
 
 ***
 
@@ -94,30 +94,43 @@ Sabemos que no solo queremos los mejores jugadores, queremos los jugadores más 
 
 ¡Complete los siguientes pasos para fusionar los datos salariales con las estadísticas del jugador!
 
-Cargue el archivo Salaries.csv en un marco de datos denominado sal utilizando 6_proyecto.csv
+**1.Cargue el archivo Salaries.csv en un dataframe utilizando 6_proyecto.csv **
 
-Use el resumen (summary(dataset)) para obtener un resumen del marco de datos de bateo y observe el año mínimo en la columna yearID. ¡Nuestros datos de bateo datan de 1871! Nuestros datos salariales comienzan en 1985, lo que significa que tenemos que eliminar los datos de bateo que ocurrieron antes de 1985.
 
-Filtre el dataset para que tenga solo datos de 1985 en adelante. 
+Use la funcion de resumen __summary(dataframe )__ para obtener un resumen del marco de datos de bateo y observe el año mínimo en la columna yearID. 
+
+**2. Resumen del data frame**
+
+¡Nuestros datos de bateo datan de 1871! Nuestros datos salariales comienzan en 1985, lo que significa que tenemos que eliminar los datos de bateo que ocurrieron antes de 1985.
+
+**3.Filtre el dataset para que tenga solo datos de 1985 en adelante.** 
 
 ¡Ahora es el momento de fusionar los datos de bateo con los datos salariales! Como tenemos jugadores que juegan varios años, tendremos repeticiones de ID de jugador por varios años, lo que significa que queremos unirnos tanto en jugadores como en años.
 
-Utilice la función merge () para combinar los marcos de datos de bateo y sal mediante c ('playerID', 'yearID'). Llamar al nuevo marco de datos combinado
+**Recuerde**: La función merge () permite combinar dataframe mendiante valores comunes/claves , en este caso son c ('playerID', 'yearID')
+**4. Combinar los data frame por playerID y 'yearID
 
-Use un resumen para verificar los datos
+**5. Utilice el resumen para verificar los datos**
 
-### Analizando los jugadores perdidos 
+### ¨Paso 4- Analizando los jugadores perdidos 
 
 Como se mencionó anteriormente, los Atletics de Oakland perdieron 3 jugadores clave durante la temporada baja. Queremos obtener sus estadísticas para ver lo que tenemos que reemplazar. Los jugadores perdidos fueron: el primera base 2000 MVP de la Liga Americana Jason Giambi (giambja01) ante los Yankees de Nueva York, el jardinero Johnny Damon (damonjo01) ante los Medias Rojas de Boston y el infielder Rainer Gustavo "Ray" Olmedo ('saenzol01').
 
-Use la función subconjunto () para obtener un marco de datos llamado lost_players del marco de datos combinado que consiste en esos 3 jugadores. Sugerencia: ¡Trate de descubrir cómo usar% en% para evitar un montón de declaraciones!
+**Recuerde**: La función subset() permite obtener la información de estos 3 jugadores a analizar o Filter() directamente. 
+__¡Trate de descubrir cómo usar %in% para evitar un montón de declaraciones!__
 
-Como todos estos jugadores se perdieron después del 2001 en la temporada baja, solo nos preocuparemos por los datos del 2001.
-Use el subconjunto de nuevo solo para tomar las filas donde yearID fue 2001.
+**1. Obtenga la información de los 3 jugadores y asignelo a un nuevo data frame**
 
-Reduzca el marco de datos de lost_players a las siguientes columnas: playerID, H, X2B, X3B, HR, OBP, SLG, BA, AB
+**2. Visualice el resultado del nuevo data frame**
+
+Como estos jugadores se perdieron después del 2001 en la temporada baja, solo nos preocuparemos por los datos del 2001. 
+
+**3. Filtre o utilice el subconjunto para tomar las filas donde yearID fue 2001**
+
+**4. Seleccione solo las siguientes columnas: playerID, H, X2B, X3B, HR, OBP, SLG, BA, AB**
 
 ### Reemplazo de jugadores 
+
 ¡Ahora tenemos toda la información que necesitamos! Aquí está su última tarea: encontrar jugadores de reemplazo para los tres jugadores clave que perdimos. Sin embargo, tienes tres restricciones:
 
 * El salario total combinado de los tres jugadores no puede exceder los 15 millones de dólares.
