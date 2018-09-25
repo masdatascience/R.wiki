@@ -94,7 +94,7 @@ Sabemos que no solo queremos los mejores jugadores, queremos los jugadores más 
 
 ¡Complete los siguientes pasos para fusionar los datos salariales con las estadísticas del jugador!
 
-**1.Cargue el archivo Salaries.csv en un dataframe utilizando 6_proyecto.csv **
+**1.Cargue el archivo Salaries.csv en un dataframe utilizando 6_proyecto.csv**
 
 
 Use la funcion de resumen __summary(dataframe )__ para obtener un resumen del marco de datos de bateo y observe el año mínimo en la columna yearID. 
