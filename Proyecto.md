@@ -111,8 +111,9 @@ Use la funcion de resumen __summary(dataframe )__ para obtener un resumen del ma
 
 ¡Ahora es el momento de fusionar los datos de bateo con los datos salariales! Como tenemos jugadores que juegan varios años, tendremos repeticiones de ID de jugador por varios años, lo que significa que queremos unirnos tanto en jugadores como en años.
 
-**Recuerde**: La función inner_join() permite combinar dataframe mendiante valores comunes/claves , en este caso son c ('playerID', 'yearID')
-**4. Combinar los data frame por playerID y 'yearID
+**Recuerde**: La función inner_join() permite combinar dataframe mendiante valores comunes/claves 
+
+**4. Combinar los data frame por playerID y yearID
 
 **5. Utilice el resumen para verificar los datos**
 
