@@ -84,7 +84,9 @@ Sugerencia: para SLG, necesita 1B (Singles), esto no está en su marco de datos.
 
 **4. Crear una columna SLG**
 
-**5.Verifique la estructura de su marco de datos usando str ()**
+**5. Crear porcentaje en base con la siguiente formula (H + BB + HBP)/(AB + BB + HBP + SF)
+
+**6.Verifique la estructura de su marco de datos usando str ()**
 
 ### Paso 3- Integrando datos salariales con datos de bateo 
 
@@ -103,7 +105,7 @@ Use la funcion de resumen __summary(dataframe )__ para obtener un resumen del ma
 
 ¡Nuestros datos de bateo datan de 1871! Nuestros datos salariales comienzan en 1985, lo que significa que tenemos que eliminar los datos de bateo que ocurrieron antes de 1985.
 
-**3.Filtre el dataset para que tenga solo datos de 1985 en adelante.** 
+**3.Filtre el dataset para que tenga solo datos de 1985 en adelante , visualice el resumen del resultado** 
 
 ¡Ahora es el momento de fusionar los datos de bateo con los datos salariales! Como tenemos jugadores que juegan varios años, tendremos repeticiones de ID de jugador por varios años, lo que significa que queremos unirnos tanto en jugadores como en años.
 
@@ -112,7 +114,7 @@ Use la funcion de resumen __summary(dataframe )__ para obtener un resumen del ma
 
 **5. Utilice el resumen para verificar los datos**
 
-### ¨Paso 4- Analizando los jugadores perdidos 
+### Paso 4- Analizando los jugadores perdidos 
 
 Como se mencionó anteriormente, los Atletics de Oakland perdieron 3 jugadores clave durante la temporada baja. Queremos obtener sus estadísticas para ver lo que tenemos que reemplazar. Los jugadores perdidos fueron: el primera base 2000 MVP de la Liga Americana Jason Giambi (giambja01) ante los Yankees de Nueva York, el jardinero Johnny Damon (damonjo01) ante los Medias Rojas de Boston y el infielder Rainer Gustavo "Ray" Olmedo ('saenzol01').
 
