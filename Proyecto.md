@@ -39,23 +39,25 @@ Accede aqui y descarga este dataset [#5](https://github.com/masdatascience/R/raw
 
 ## Pasos a desarrollar
 
-**Cargue el archivo a un data frame**
+### Parte 1 - Cargue y gestión inicial de datos
+
+**1.Cargue el archivo a un data frame**
 Cargue el archivo 5_proyecto.csv a un data frame (read.csv)
 
-**Use head o tail para visualizar los datos cargados**
+**2.Use head o tail para visualizar los datos cargados**
 
-**Use str () para verificar la estructura.**
+**3.Use str () para verificar la estructura.**
 ¡Preste mucha atención a cómo las columnas obtienen una '$' frente a ellas! 
 ¡Necesitarás saber esto para llamar a esas columnas!
 
-**Visualice las primeras cinco filas de la columna AB (At Bats)**
+**4.Visualice las primeras cinco filas de la columna AB (At Bats)**
 
-**Visualice las primeras cinco filas de la columna dobles (X2B)**
+**5.Visualice las primeras cinco filas de la columna dobles (X2B)**
 
-**Nota rapida:** Si tiene inconvenientes en acceder a las columnas que comienzan con número, utilice dataframe[,'2B',with=FALSE] o acceda a este enlace [Aquí](https://stackoverflow.com/questions/15637132/how-to-reference-column-names-that-start-with-a-number-in-data-table)
+**Nota rapida:** Si tiene inconvenientes en acceder a las columnas que comienzan con número, utilice __dataframe[,'2B',with=FALSE]__ o acceda a este enlace [Aquí](https://stackoverflow.com/questions/15637132/how-to-reference-column-names-that-start-with-a-number-in-data-table)
 
 
-### Ingeniería 
+### Parte 2 - Ingeniería 
 ¡Necesitamos agregar tres estadísticas más que se usaron en Moneyball! Estos son:
 
 * [Promedio de bateo](https://en.wikipedia.org/wiki/Batting_average) 
@@ -64,16 +66,18 @@ Cargue el archivo 5_proyecto.csv a un data frame (read.csv)
 Haga clic en los enlaces provistos y busque en la página de wikipedia la fórmula para crear la nueva estadística. Por ejemplo, para Batting Average, necesitarás desplazarte hacia abajo hasta que veas: 
 _AVG = H / AB_
  
-Lo que significa que el promedio de bateo es igual a H (éxitos) dividido por AB (en la base). Así que haremos lo siguiente para crear una nueva columna llamada BA y agregarla a nuestro marco de datos:
-__bateo $ BA <- bateo $ H / bateo $ AB__
-Después de hacer esta operación, verifique las últimas 5 entradas de la columna BA de su marco de datos y debería verse así:
- __tail(dataframe$BA , 5)__
+Lo que significa que el promedio de bateo es igual a H (éxitos) dividido por AB (en la base). 
+Así que haremos lo siguiente para crear una nueva columna llamada BA y agregarla a nuestro marco de datos:
+**1. Agregar nueva columna: __bateo $ BA <- bateo $ H / bateo $ AB__**
+
+**2.verifique las últimas 5 entradas de la columna BA de su marco de datos**
 
 ¡Ahora haz lo mismo para algunas columnas nuevas! En Porcentaje Base (OBP) y Porcentaje de Slugging (SLG). Sugerencia: para SLG, necesita 1B (Singles), esto no está en su marco de datos. Sin embargo, puede calcularlo restando dobles, triples y jonrones de hits totales (H): 1B = H-2B-3B-HR
-* Crear una columna OBP
-* Crear una columna SLG
 
-**Verifique la estructura de su marco de datos usando str ()**
+**3. Crear columna OBP**
+**4. Crear una columna SLG**
+
+**5.Verifique la estructura de su marco de datos usando str ()**
 
 ## Integrando datos salariales con datos de bateo 
 
