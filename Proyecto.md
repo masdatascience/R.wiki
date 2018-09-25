@@ -2,7 +2,7 @@
 
 # Proyecto MoneyBall 
 ## Comencemos... por el inicio : Reglas de béisbol 
-No necesita saber mucho sobre béisbol para completar este ejercicio. Si no está familiarizado con el béisbol, ¡vea este útil video explicativo!
+No necesita saber mucho sobre béisbol para completar este ejercicio. Si no está familiarizado con el béisbol, ¡vea este útil video explicativo! Presionando [Aquí](https://github.com/masdatascience/R/raw/master/Videos/intro_baseball.mp4)
 
 ### Antecedentes
 _Fuente: Wikipedia_
